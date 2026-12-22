@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22T23:41:03.942Z",
+  "categories": {
+    "expense": [],
+    "income": [
+      "บรรจง",
+      "อติพัฒน์(ปุ๊ก)",
+      "แลค",
+      "พี่เปี๊ยก วิบูลย์",
+      "อ.ปกรณ์",
+      "เกรียงศักดิ์",
+      "ธเนตร",
+      "สุวรรณ",
+      "พนมไพร",
+      "จอน",
+      "วิเชษฐ์",
+      "อิทธิศักดิ์",
+      "อำพันธ์."
+    ]
+  },
+  "transactions": [
+    {
+      "id": "mxzcbbk5qcyl9xu",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "บรรจง",
+      "note": ""
+    },
+    {
+      "id": "mxzcccgdemiroyy",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "อติพัฒน์(ปุ๊ก)",
+      "note": ""
+    },
+    {
+      "id": "mxzcd7b2wposdjl",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "แลค",
+      "note": ""
+    },
+    {
+      "id": "mxzcdu2g2bjpe2h",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "พี่เปี๊ยก วิบูลย์",
+      "note": ""
+    },
+    {
+      "id": "mxzcgmgo7bvd1vv",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "อ.ปกรณ์",
+      "note": ""
+    },
+    {
+      "id": "mxzch1xzofwsxk6",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "เกรียงศักดิ์",
+      "note": ""
+    },
+    {
+      "id": "mxzchekf72fmtpz",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "ธเนตร",
+      "note": ""
+    },
+    {
+      "id": "mxzci6zi6qn96ik",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "สุวรรณ",
+      "note": ""
+    },
+    {
+      "id": "mxzciox9t2fcqnw",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "พนมไพร",
+      "note": ""
+    },
+    {
+      "id": "mxzcje874lliayj",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "จอน",
+      "note": ""
+    },
+    {
+      "id": "mxzcjsnrkkl1iyw",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "วิเชษฐ์",
+      "note": ""
+    },
+    {
+      "id": "mxzck7f387fedvr",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "อิทธิศักดิ์",
+      "note": ""
+    },
+    {
+      "id": "mxzckoqunak90dr",
+      "type": "income",
+      "date": "2026-12-23",
+      "amount": 1500,
+      "category": "อำพันธ์.",
+      "note": ""
+    }
+  ]
+}
